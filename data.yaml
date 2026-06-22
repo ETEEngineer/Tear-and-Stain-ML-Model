@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 1
+names: ['Tear']
+
+roboflow:
+  workspace: abdulla-shaikh-s-workspace
+  project: proejct_1
+  version: dataset
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/abdulla-shaikh-s-workspace/proejct_1/dataset/dataset
